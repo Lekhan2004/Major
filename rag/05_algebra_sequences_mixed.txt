@@ -1,0 +1,184 @@
+## Algebraic Unknowns
+
+### Concept
+Represent an unknown quantity with a variable, express related quantities from the story, then solve the resulting equation.
+
+### When to Use
+- A total is known but one or more parts are unknown.
+- Quantities are described by "more than", "times as many", or fractional relationships.
+- The answer requires solving for a hidden base amount.
+
+### Key Trigger Phrases
+- let x be
+- total is
+- more than
+- less than
+- times as many
+- one-half of
+- one-fourth more than
+
+### Core Formula
+x + related_terms = total
+Related amount = expression in x
+Solve by isolating x
+
+### Step-by-Step Method
+1. Choose one unknown base quantity as x.
+2. Express every other related quantity in terms of x.
+3. Write one equation using the known total or condition.
+4. Solve for x and then compute the requested quantity.
+
+### Common Mistakes
+- Choosing a variable for a derived quantity and then forgetting the base relation.
+- Solving for x but not converting to the requested person or item.
+- Treating "one-fourth more than x" as x/4 instead of 1.25x.
+
+### Example Pattern: Total With Fraction and Offset
+Problem: Three people collected 43 insects. One collected x, the second collected half of x, and the third collected half of x plus 7. How many did the third person collect?
+Variable Mapping:
+- First = x
+- Second = x/2
+- Third = x/2 + 7
+Equation Form:
+- x + x/2 + (x/2 + 7) = 43
+Reasoning:
+- The halves combine to x, so 2x + 7 = 43.
+- x = 18.
+- Third person = 9 + 7 = 16.
+Answer: 16
+
+### Example Pattern: Ratio With Total
+Problem: One person has 4 times as much money as another, and together they have 100. How much does the person with more money have?
+Variable Mapping:
+- Smaller = x
+- Larger = 4x
+Equation Form:
+- x + 4x = 100
+Reasoning:
+- 5x = 100, so x = 20.
+- Larger amount = 80.
+Answer: 80
+
+## Averages and Missing Values
+
+### Concept
+Use average = total / count, or total = average x count, then solve for a missing total or missing member.
+
+### When to Use
+- The problem asks for an average.
+- An average and all but one values are known.
+- A score or temperature total must be reconstructed from the mean.
+
+### Key Trigger Phrases
+- average
+- mean
+- on average
+- total score needed
+- missing score
+
+### Core Formula
+Average = total / count
+Total = average x count
+Missing value = total - known_sum
+
+### Step-by-Step Method
+1. Count how many items are included in the average.
+2. Multiply average by count to recover the total when needed.
+3. Add known values.
+4. Subtract known sum from total to get the missing value.
+
+### Common Mistakes
+- Dividing by the wrong count.
+- Forgetting to remove a dropped score before averaging.
+- Averaging values before deriving all hidden numbers.
+
+### Example Pattern: Missing Score From Target Average
+Problem: Six test scores are averaged after dropping the lowest of six. Five scores are 89, 71, 92, 100, and 86, and the desired average of the counted scores is 93. What is the sixth score?
+Variable Mapping:
+- Counted tests = 5 after dropping the lowest
+- Target total = 93 x 5
+- Known counted scores = 89 + 92 + 100 + 86
+Equation Form:
+- Missing score = target total - known counted sum
+Reasoning:
+- Lowest current score is 71, so it is dropped.
+- Target total = 465.
+- Known counted sum = 367.
+- Needed sixth score = 98.
+Answer: 98
+
+### Example Pattern: Mean From Mixed Values
+Problem: Four zebras have 17, 17, 36, and half of 36 stripes. What is the average number of stripes?
+Variable Mapping:
+- Fourth zebra = 36 / 2
+- Total zebras = 4
+Equation Form:
+- Average = (17 + 17 + 36 + 18) / 4
+Reasoning:
+- Total stripes = 88.
+- Average = 22.
+Answer: 22
+
+## Multi-step Mixed Operations
+
+### Concept
+Combine multiple reasoning patterns in sequence when no single operation solves the problem.
+
+### When to Use
+- The story mixes totals, rates, percentages, costs, or comparisons.
+- The answer requires at least three dependent calculations.
+- Intermediate quantities must be computed before the final operation.
+
+### Key Trigger Phrases
+- first
+- then
+- after
+- in total
+- how much left
+- how much profit
+- how many more
+
+### Core Formula
+Final answer = operation_n(...operation_2(operation_1(inputs)))
+
+### Step-by-Step Method
+1. Identify the hidden intermediate quantities.
+2. Solve them in the order required by the story.
+3. Keep a running list of derived values.
+4. Finish with the operation asked in the question.
+
+### Common Mistakes
+- Jumping to the final operation before deriving all needed values.
+- Combining steps that use different bases.
+- Losing track of whether a number is a total, a rate, a remainder, or a difference.
+
+### Example Pattern: Count Then Remove Then Add
+Problem: A person has 2 plants on each of 40 ledges, receives 18 more plants, and gives away 1 plant from each ledge. How many plants remain?
+Variable Mapping:
+- Initial plants = 2 x 40
+- New plants = 18
+- Plants given away = 1 x 40
+Equation Form:
+- Remaining = initial + new - given away
+Reasoning:
+- Initial plants = 80.
+- After receiving more, total = 98.
+- Given away = 40.
+- Remaining = 58.
+Answer: 58
+
+### Example Pattern: Multi-Layer Cost Target
+Problem: A jacket costs $30, two pairs of shoes cost $20 each, a student already has $10, earns $20 babysitting, and earns $4 each time mowing the lawn. How many times must the lawn be mowed to afford everything?
+Variable Mapping:
+- Total cost = 30 + (2 x 20)
+- Money already available = 10 + 20
+- Needed from mowing = total cost - available
+- Mows needed = needed / 4
+Equation Form:
+- Mows needed = (70 - 30) / 4
+Reasoning:
+- Total cost = 70.
+- Already available = 30.
+- Still needed = 40.
+- Lawn mows needed = 10.
+Answer: 10

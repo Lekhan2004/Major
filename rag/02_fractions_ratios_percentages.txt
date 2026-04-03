@@ -1,0 +1,182 @@
+## Fractions
+
+### Concept
+Find a fraction of a quantity or track fractions taken from the current remainder.
+
+### When to Use
+- The problem says half, third, quarter, or another fraction of a total.
+- A later fraction is taken from what remains.
+- The answer depends on converting a fraction into an amount.
+
+### Key Trigger Phrases
+- half of
+- one-third of
+- quarter of
+- fraction of the remaining
+- left after
+
+### Core Formula
+Part = fraction x total
+Remaining = total - part
+Sequential remaining = total x (1 - first_fraction) x (1 - second_fraction_of_remaining if same remainder path)
+
+### Step-by-Step Method
+1. Identify the base quantity for each fraction.
+2. Convert the fraction into a numerical amount.
+3. Subtract if the problem asks for what remains.
+4. For sequential fractions, update the base after each step.
+
+### Common Mistakes
+- Applying every fraction to the original total.
+- Subtracting the numerator or denominator instead of the fraction amount.
+- Confusing "fraction used" with "fraction left".
+
+### Example Pattern: Fraction of Total
+Problem: A person has 60 apples, eats two-fifths, then gives away 25% of what remains. How many are left?
+Variable Mapping:
+- Start = 60
+- First used = 2/5 of 60
+- Second used = 25% of remaining
+Equation Form:
+- Remaining = 60 - (2/5 x 60) - (1/4 x after_first_step)
+Reasoning:
+- First used = 24.
+- Remaining after eating = 36.
+- Second used = 9.
+- Final remaining = 27.
+Answer: 27
+
+### Example Pattern: Sequential Fraction of Remaining
+Problem: There are 100 hats. Half are red, then three-fifths of the remaining hats are blue. How many hats are neither red nor blue?
+Variable Mapping:
+- Start = 100
+- Red = 1/2 x 100
+- Remaining after red = 50
+- Blue = 3/5 x 50
+Equation Form:
+- White = 100 - red - blue
+Reasoning:
+- Red hats = 50.
+- Blue hats = 30.
+- Neither red nor blue = 20.
+Answer: 20
+
+## Ratios and Proportions
+
+### Concept
+Relate quantities by multiplicative comparison such as twice as many, half as much, or part-to-part ratios.
+
+### When to Use
+- One amount is given as a multiple or fraction of another.
+- The problem compares two categories proportionally.
+- A missing quantity can be found from a known ratio and total.
+
+### Key Trigger Phrases
+- twice as many
+- half as much
+- three times
+- ratio
+- for every
+- in the same proportion
+
+### Core Formula
+Related amount = multiplier x base
+If a:b = x:y, then a / b = x / y
+Total from ratio parts = ratio_sum_unit x (sum of ratio parts)
+
+### Step-by-Step Method
+1. Choose the base quantity.
+2. Express each related quantity using the ratio or multiplier.
+3. Add or compare the resulting amounts as needed.
+4. If a total is given, solve for one ratio unit first.
+
+### Common Mistakes
+- Treating "twice as many" as plus 2 instead of times 2.
+- Using the wrong base for the comparison.
+- Mixing part-to-part ratio with part-to-whole percentage.
+
+### Example Pattern: Direct Multiplier
+Problem: A recipe needs 2 bolts of blue fabric and half as much white fabric. How many bolts are needed in total?
+Variable Mapping:
+- Blue = 2
+- White = 1/2 x blue
+Equation Form:
+- Total = blue + white
+Reasoning:
+- White fabric = 1.
+- Total fabric = 3.
+Answer: 3
+
+### Example Pattern: Ratio Unit From Total
+Problem: The sum of two lengths is 40, and one is 4 times the other. What is the longer length?
+Variable Mapping:
+- Shorter = x
+- Longer = 4x
+Equation Form:
+- x + 4x = 40
+Reasoning:
+- 5x = 40, so x = 8.
+- Longer length = 32.
+Answer: 32
+
+## Percentages
+
+### Concept
+Convert a percent to a fraction of 100, then apply it to a base quantity for increase, decrease, or part-of-total reasoning.
+
+### When to Use
+- The problem includes percent of, percent off, percent more, or percent less.
+- A value changes by a percentage.
+- A known percent must be converted into an actual amount.
+
+### Key Trigger Phrases
+- percent of
+- % of
+- discount
+- off
+- increase
+- decrease
+- more than
+- less than
+
+### Core Formula
+Part = percent x base / 100
+Increase result = base x (1 + percent / 100)
+Decrease result = base x (1 - percent / 100)
+Remaining after percent used = base - part
+
+### Step-by-Step Method
+1. Identify the correct base quantity.
+2. Convert the percent into decimal or fraction form.
+3. Compute the percent amount.
+4. Add for increase or subtract for decrease.
+
+### Common Mistakes
+- Applying the percent to the wrong base.
+- Treating "20% more" as 0.20x instead of 1.20x for the new total.
+- Forgetting that a later percent may apply to the remainder, not the original total.
+
+### Example Pattern: Percentage Increase
+Problem: A club has 50 members and enrollment increases by 20%. How many members are there now?
+Variable Mapping:
+- Original = 50
+- Increase rate = 20%
+Equation Form:
+- New total = 50 x 1.20
+Reasoning:
+- Increase = 10.
+- New total = 60.
+Answer: 60
+
+### Example Pattern: Percentage of Remainder
+Problem: A school loan is 40% of a house price of 250,000. Sixty percent of that loan is repaid. How much of the loan is still unpaid?
+Variable Mapping:
+- Loan = 40% of 250,000
+- Paid = 60% of loan
+Equation Form:
+- Unpaid = loan - paid
+Reasoning:
+- Loan = 100,000.
+- Paid = 60,000.
+- Unpaid = 40,000.
+Answer: 40,000

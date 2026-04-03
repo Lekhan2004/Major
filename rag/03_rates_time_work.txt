@@ -1,0 +1,180 @@
+## Rates and Time
+
+### Concept
+A rate tells how much happens per unit of time, distance, or item. Multiply rate by time for total, or divide total by rate for time.
+
+### When to Use
+- The problem uses "per hour", "per day", "every 10 minutes", or similar wording.
+- A distance, production amount, or usage amount depends on time.
+- The answer asks for total output, total time, or missing rate.
+
+### Key Trigger Phrases
+- per hour
+- per day
+- every minute
+- each week
+- speed
+- rate
+- in 10 minutes
+
+### Core Formula
+Amount = rate x time
+Time = amount / rate
+Rate = amount / time
+
+### Step-by-Step Method
+1. Match units before calculating.
+2. Identify the fixed rate and the matching time interval.
+3. Multiply for total amount or divide for missing time.
+4. Convert units only after the main calculation if needed.
+
+### Common Mistakes
+- Mixing hours with minutes without conversion.
+- Using the wrong time interval for the stated rate.
+- Adding rates directly when only totals should be added.
+
+### Example Pattern: Single Fixed Rate
+Problem: A fog bank covers 3 miles every 10 minutes. How long does it take to cover 42 miles?
+Variable Mapping:
+- Rate = 3 miles per 10 minutes
+- Distance = 42 miles
+Equation Form:
+- Time = (42 / 3) x 10
+Reasoning:
+- It takes 14 equal intervals.
+- Total time = 140 minutes.
+Answer: 140 minutes
+
+### Example Pattern: Multi-Phase Daily Rate
+Problem: A person walks 20 miles per weekday and 10 miles per weekend day. How far does the person walk in one week?
+Variable Mapping:
+- Weekday rate = 20 for 5 days
+- Weekend rate = 10 for 2 days
+Equation Form:
+- Total = (20 x 5) + (10 x 2)
+Reasoning:
+- Weekday distance = 100.
+- Weekend distance = 20.
+- Weekly total = 120.
+Answer: 120
+
+## Work Problems
+
+### Concept
+Treat work like a rate problem: each worker completes a fraction of the job per unit time.
+
+### When to Use
+- People or machines complete jobs, chores, pages, or production.
+- Multiple workers contribute in parallel.
+- The question asks how much is finished or how long the full job takes.
+
+### Key Trigger Phrases
+- finish the job
+- complete in
+- working together
+- per worker
+- per machine
+- pages per hour
+
+### Core Formula
+Work done = rate x time
+Combined rate = rate1 + rate2 (+ ...)
+Time for one job = 1 / combined_rate
+
+### Step-by-Step Method
+1. Convert each worker's productivity into a rate.
+2. Add rates if they work together at the same time.
+3. Multiply combined rate by time for completed work, or divide total work by combined rate for total time.
+4. Keep the work unit consistent as one whole job or one task count.
+
+### Common Mistakes
+- Adding times instead of rates for simultaneous work.
+- Forgetting that partial work may already be finished.
+- Mixing "jobs per hour" with "hours per job".
+
+### Example Pattern: Remaining Work Per Day
+Problem: A student has 39 pages to read, already finished 15, and has 4 days left. How many pages per day are needed?
+Variable Mapping:
+- Total pages = 39
+- Done = 15
+- Days left = 4
+Equation Form:
+- Per day = (39 - 15) / 4
+Reasoning:
+- Remaining pages = 24.
+- Needed per day = 6.
+Answer: 6
+
+### Example Pattern: Multiple Workers Add Rates
+Problem: One worker makes 5 questions per hour for 8 hours on one test and 5 questions per hour for 6 hours on another. How many questions remain unfinished if the tests have 75 and 100 questions?
+Variable Mapping:
+- Test 1 done = 5 x 8
+- Test 2 done = 5 x 6
+- Test totals = 75 and 100
+Equation Form:
+- Remaining = (75 - test1_done) + (100 - test2_done)
+Reasoning:
+- Test 1 unfinished = 35.
+- Test 2 unfinished = 70.
+- Total unfinished = 105.
+Answer: 105
+
+## Consecutive or Sequential Changes
+
+### Concept
+Track a quantity through several stages where each stage changes the current amount.
+
+### When to Use
+- The story has ordered steps such as bought, lost, found, used, then added more.
+- The answer depends on the final running total.
+- Fractions or percentages are applied after earlier changes.
+
+### Key Trigger Phrases
+- then
+- after that
+- remaining
+- later
+- next
+- left at the end
+
+### Core Formula
+Running total after step n = running total after step n-1 +/- change_n
+
+### Step-by-Step Method
+1. Start from the initial amount.
+2. Apply each change in the exact order stated.
+3. Recompute the new current total after every step.
+4. Stop at the quantity the question asks about.
+
+### Common Mistakes
+- Rearranging steps that depend on current totals.
+- Applying a later fraction to the original amount.
+- Forgetting additions after earlier losses.
+
+### Example Pattern: Running Inventory
+Problem: A person has 18 cookies, eats 3, eats 2 more from one type, gives away 2, then bakes 12 more. How many cookies are there now?
+Variable Mapping:
+- Start = 18
+- Losses = 3, 2, 2
+- New cookies = 12
+Equation Form:
+- Final = 18 - 3 - 2 - 2 + 12
+Reasoning:
+- After losses, 11 cookies remain.
+- After baking, total = 23.
+Answer: 23
+
+### Example Pattern: Work Backward From End State
+Problem: At the end of day 3 there are 78 bandages. Day 3 adds 100 and uses 25. Day 2 uses 28. Day 1 adds 50 and uses 38. How many were there before day 1?
+Variable Mapping:
+- End of day 3 = 78
+- Day 3 net = +75
+- Day 2 net = -28
+- Day 1 net = +12
+Equation Form:
+- Start = 78 - 75 + 28 - 12
+Reasoning:
+- Before day 3, there were 3.
+- Before day 2, there were 31.
+- Before day 1, there were 19.
+Answer: 19

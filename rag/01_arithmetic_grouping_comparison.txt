@@ -1,0 +1,169 @@
+## Arithmetic and Counting
+
+### Concept
+Direct combination, subtraction, multiplication, or division of known quantities.
+
+### When to Use
+- The problem asks for a total, remainder, or equal share.
+- Quantities are given directly or after one simple conversion.
+- Words like "each", "every", "total", or "left" determine the operation.
+
+### Key Trigger Phrases
+- total
+- altogether
+- left
+- remaining
+- each
+- every
+- per
+- split equally
+
+### Core Formula
+Total = a + b + c
+Remainder = start - used
+Repeated total = groups x amount_per_group
+Equal share = total / number_of_shares
+
+### Step-by-Step Method
+1. List every quantity that contributes to the answer.
+2. Convert "each" or "per" statements into multiplication.
+3. Add all gains and subtract all losses.
+4. Divide only if the question asks for a per-person or per-group amount.
+
+### Common Mistakes
+- Mixing up total items with items per group.
+- Forgetting one category before adding.
+- Dividing when the question asks for the total, not the share.
+- Subtracting a fraction before computing its actual amount.
+
+### Example Pattern: Build Total Then Add New Items
+Problem: A student has 22 green pens and 10 yellow pens, then buys 6 bags of 9 blue pens and 2 bags of 6 red pens. How many pens does the student have now?
+Variable Mapping:
+- Initial pens = 22 + 10
+- Blue pens = 6 x 9
+- Red pens = 2 x 6
+Equation Form:
+- Total = initial + blue + red
+Reasoning:
+- Initial pens = 32.
+- Blue pens = 54.
+- Red pens = 12.
+- Total = 32 + 54 + 12 = 98.
+Answer: 98
+
+### Example Pattern: Subtract Used From Produced
+Problem: A farm produces 16 eggs per day, uses 3 for breakfast and 4 for baking, and sells the rest. How many eggs remain to sell?
+Variable Mapping:
+- Produced = 16
+- Used = 3 + 4
+Equation Form:
+- Sold amount = produced - used
+Reasoning:
+- Used eggs = 7.
+- Remaining eggs = 16 - 7 = 9.
+Answer: 9
+
+## Comparison and Difference
+
+### Concept
+Find how much more, less, older, longer, or heavier one quantity is than another.
+
+### When to Use
+- The question asks for a difference between two totals or two derived amounts.
+- One quantity is described as more or less than another.
+- The final answer is a gap, not a combined total.
+
+### Key Trigger Phrases
+- how many more
+- how much less
+- difference
+- older than
+- longer than
+- fewer than
+
+### Core Formula
+Difference = larger - smaller
+Compared value = base +/- adjustment
+
+### Step-by-Step Method
+1. Compute each side completely.
+2. Identify which quantity is larger.
+3. Subtract smaller from larger.
+4. Check whether the question asks for the larger amount instead of the gap.
+
+### Common Mistakes
+- Adding the values when the question asks "how many more".
+- Subtracting before computing derived values.
+- Reversing the comparison direction.
+
+### Example Pattern: Compare Final Totals
+Problem: One child reads 10 pages yesterday and 18 today, while another child reads 13 pages total. How many more pages did the first child read?
+Variable Mapping:
+- First child total = 10 + 18
+- Second child total = 13
+Equation Form:
+- Difference = first total - second total
+Reasoning:
+- First child total = 28.
+- Difference = 28 - 13 = 15.
+Answer: 15
+
+## Set, Grouping, and Distribution
+
+### Concept
+Count or distribute items across groups with different sizes, rates, or shares.
+
+### When to Use
+- Different subgroups receive different amounts.
+- A total must be split evenly.
+- The problem combines equal groups with an extra fixed amount.
+
+### Key Trigger Phrases
+- each group
+- per child
+- split among
+- shared equally
+- two friends get
+- three groups of
+
+### Core Formula
+Grouped total = (count1 x rate1) + (count2 x rate2) + extra
+Equal share = total / people
+Needed groups = total_people / served_per_group
+
+### Step-by-Step Method
+1. Identify each subgroup and its rate.
+2. Multiply within each subgroup.
+3. Add any fixed extras or separate categories.
+4. Divide only if the result must be shared.
+
+### Common Mistakes
+- Using one rate for all groups.
+- Forgetting extra items outside the groups.
+- Dividing too early before totaling all items.
+
+### Example Pattern: Mixed Group Counts
+Problem: Two friends want 5 gifts each, three friends want 2 gifts each, and there are 10 extra gifts. How many gifts are needed?
+Variable Mapping:
+- Group A = 2 friends x 5
+- Group B = 3 friends x 2
+- Extra = 10
+Equation Form:
+- Total = group A + group B + extra
+Reasoning:
+- Group A needs 10 gifts.
+- Group B needs 6 gifts.
+- Total = 10 + 6 + 10 = 26.
+Answer: 26
+
+### Example Pattern: Equal Share After Combining
+Problem: Two bags contain 55 chips each and 5 children share them equally. How many chips does each child get?
+Variable Mapping:
+- Total chips = 2 x 55
+- Children = 5
+Equation Form:
+- Share = total chips / children
+Reasoning:
+- Total chips = 110.
+- Each child gets 110 / 5 = 22.
+Answer: 22

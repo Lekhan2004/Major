@@ -1,0 +1,22 @@
+# Django Core
+Django==5.2.9
+djangorestframework==3.16.1
+django-cors-headers==4.9.0
+django-environ==0.12.0
+
+# Database
+psycopg2-binary==2.9.11
+
+# RAG Dependencies
+chromadb==1.5.5
+PyPDF2==3.0.1
+ollama==0.6.1
+
+# LLM APIs
+google-generativeai==0.8.6
+google-genai==1.56.0
+openai==2.14.0
+
+# Utilities
+requests==2.32.5
+tqdm==4.67.1

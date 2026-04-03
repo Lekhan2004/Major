@@ -1,0 +1,520 @@
+## Arithmetic and Counting
+
+### Concept
+Use direct arithmetic when the problem gives known quantities that must be combined, removed, repeated, or shared equally.
+
+### When to Use
+- The question asks for a total, remainder, or equal share.
+- Quantities are given directly or after one simple conversion.
+- Words like "each", "every", "left", or "altogether" determine the operation.
+
+### Key Trigger Phrases
+- total
+- altogether
+- combined
+- left
+- remaining
+- each
+- every
+- per
+- split equally
+
+### Core Formula
+Total = a + b + c
+Remainder = start - used
+Repeated_total = groups x amount_per_group
+Equal_share = total / number_of_shares
+
+### Step-by-Step Method
+1. List every quantity that contributes to the answer.
+2. Convert "each" or "per" statements into multiplication.
+3. Subtract losses from the correct base.
+4. Divide only if the question asks for a per-person or per-group amount.
+
+### Common Mistakes
+- Dividing when the question asks for the total.
+- Forgetting one category before adding.
+- Subtracting a fraction before converting it to an amount.
+- Mixing total items with items per group.
+
+### Example Pattern: Build Total From Parts
+Problem: A student has 22 green pens and 10 yellow pens, then buys 6 bags of 9 blue pens and 2 bags of 6 red pens. How many pens are there now?
+Variable Mapping:
+- Initial = 22 + 10
+- Blue = 6 x 9
+- Red = 2 x 6
+Equation Form:
+- Total = Initial + Blue + Red
+Reasoning:
+- Initial = 32.
+- Blue = 54.
+- Red = 12.
+- Total = 98.
+Answer: 98
+
+### Example Pattern: Subtract Used From Total
+Problem: A farm produces 16 eggs per day, uses 3 for breakfast and 4 for baking, and sells the rest. How many eggs remain to sell?
+Variable Mapping:
+- Produced = 16
+- Used = 3 + 4
+Equation Form:
+- Remaining = Produced - Used
+Reasoning:
+- Used = 7.
+- Remaining = 9.
+Answer: 9
+
+## Comparison and Difference
+
+### Concept
+Compute two quantities completely, then compare them to find how much more, less, older, longer, or heavier one is than the other.
+
+### When to Use
+- The question asks for a difference between two totals or two derived amounts.
+- One quantity is described relative to another.
+- The final answer is a gap, not a combined total.
+
+### Key Trigger Phrases
+- how many more
+- how much less
+- difference
+- older than
+- fewer than
+- longer than
+
+### Core Formula
+Difference = larger - smaller
+Compared_value = base +/- adjustment
+
+### Step-by-Step Method
+1. Compute each side fully.
+2. Identify which quantity is larger.
+3. Subtract smaller from larger.
+4. Check whether the question asks for the gap or for one of the compared totals.
+
+### Common Mistakes
+- Adding when the question asks "how many more".
+- Subtracting before deriving both quantities.
+- Reversing comparison direction.
+
+### Example Pattern: Compare Final Totals
+Problem: One child reads 10 pages yesterday and 18 today, while another child reads 13 pages total. How many more pages did the first child read?
+Variable Mapping:
+- First_total = 10 + 18
+- Second_total = 13
+Equation Form:
+- Difference = First_total - Second_total
+Reasoning:
+- First_total = 28.
+- Difference = 15.
+Answer: 15
+
+## Fractions, Ratios, and Percentages
+
+### Concept
+Use multiplicative relationships when a quantity is described as a fraction, ratio, or percentage of another quantity.
+
+### When to Use
+- The problem says half, third, quarter, percent, ratio, or multiple.
+- One amount depends on another through a multiplier.
+- A later fraction or percent applies to a remainder.
+
+### Key Trigger Phrases
+- half of
+- one-third of
+- quarter of
+- twice as many
+- ratio
+- percent of
+- percent off
+- more than
+- less than
+
+### Core Formula
+Part = fraction x base
+Related_amount = multiplier x base
+Percent_part = base x percent / 100
+Increase_result = base x (1 + percent / 100)
+Decrease_result = base x (1 - percent / 100)
+
+### Step-by-Step Method
+1. Identify the correct base quantity.
+2. Convert the fraction, ratio, or percent into a multiplier.
+3. Compute the derived amount.
+4. Update the base if later steps apply to the remainder instead of the original total.
+
+### Common Mistakes
+- Applying every fraction or percent to the original total.
+- Treating "twice as many" as plus 2 instead of times 2.
+- Treating "20% more" as 0.20x instead of 1.20x for the new total.
+- Confusing part-to-part ratio with part-to-whole percentage.
+
+### Example Pattern: Sequential Fraction of Remainder
+Problem: A person has 60 apples, eats two-fifths, then gives away 25% of what remains. How many are left?
+Variable Mapping:
+- Start = 60
+- First_used = 2/5 x 60
+- After_first = Start - First_used
+- Second_used = 25% x After_first
+Equation Form:
+- Remaining = Start - First_used - Second_used
+Reasoning:
+- First_used = 24.
+- After_first = 36.
+- Second_used = 9.
+- Remaining = 27.
+Answer: 27
+
+### Example Pattern: Ratio Unit From Total
+Problem: Two lengths sum to 40, and one is 4 times the other. What is the longer length?
+Variable Mapping:
+- Shorter = x
+- Longer = 4x
+Equation Form:
+- x + 4x = 40
+Reasoning:
+- 5x = 40.
+- x = 8.
+- Longer = 32.
+Answer: 32
+
+### Example Pattern: Percentage Increase
+Problem: A club has 50 members and enrollment increases by 20%. How many members are there now?
+Variable Mapping:
+- Original = 50
+- Increase_rate = 20%
+Equation Form:
+- New_total = 50 x 1.20
+Reasoning:
+- Increase = 10.
+- New_total = 60.
+Answer: 60
+
+## Rates, Time, and Work
+
+### Concept
+A rate tells how much happens per unit of time, distance, or task. Multiply rate by time for totals, divide totals by rate for time, and add rates when workers act together.
+
+### When to Use
+- The problem uses "per hour", "per day", or similar wording.
+- A distance, output, or amount depends on time.
+- Workers, machines, or people contribute to a job.
+
+### Key Trigger Phrases
+- per hour
+- per day
+- every minute
+- speed
+- rate
+- complete in
+- working together
+- per machine
+
+### Core Formula
+Amount = rate x time
+Time = amount / rate
+Rate = amount / time
+Work_done = rate x time
+Combined_rate = rate1 + rate2 + ...
+
+### Step-by-Step Method
+1. Match units before calculating.
+2. Identify the fixed rate and matching time interval.
+3. Multiply for total amount or divide for missing time.
+4. Add rates only when workers act simultaneously on the same kind of work.
+
+### Common Mistakes
+- Mixing hours and minutes without conversion.
+- Adding times instead of rates for simultaneous work.
+- Using the wrong time interval for the stated rate.
+- Mixing "jobs per hour" with "hours per job".
+
+### Example Pattern: Single Fixed Rate
+Problem: A fog bank covers 3 miles every 10 minutes. How long does it take to cover 42 miles?
+Variable Mapping:
+- Rate = 3 miles per 10 minutes
+- Distance = 42 miles
+Equation Form:
+- Time = (42 / 3) x 10
+Reasoning:
+- Number_of_intervals = 14.
+- Time = 140 minutes.
+Answer: 140 minutes
+
+### Example Pattern: Remaining Work Per Day
+Problem: A student has 39 pages to read, already finished 15, and has 4 days left. How many pages per day are needed?
+Variable Mapping:
+- Total_pages = 39
+- Done = 15
+- Days_left = 4
+Equation Form:
+- Per_day = (Total_pages - Done) / Days_left
+Reasoning:
+- Remaining = 24.
+- Per_day = 6.
+Answer: 6
+
+## Money and Cost
+
+### Concept
+Track spending, earnings, unit prices, revenue, and profit by separating each money flow and combining them in the correct order.
+
+### When to Use
+- Items have prices per unit, pack, or serving.
+- A budget is reduced by expenses.
+- The question asks for profit, total cost, money left, or unit price.
+
+### Key Trigger Phrases
+- costs
+- price each
+- sold for
+- earns
+- profit
+- left to spend
+- unit price
+
+### Core Formula
+Total_cost = quantity x unit_price
+Revenue = quantity x selling_price
+Profit = revenue - total_cost
+Budget_left = starting_money - total_spent
+Unit_price = total_cost / total_units
+
+### Step-by-Step Method
+1. Compute each category of cost or revenue separately.
+2. Add all expenses that belong to the total cost.
+3. Subtract expenses from a budget or subtract cost from revenue for profit.
+4. Divide only if the question asks for a per-item amount.
+
+### Common Mistakes
+- Mixing cost and selling price.
+- Forgetting extra costs like repairs or supplies.
+- Using total money earned when the question asks for money left.
+
+### Example Pattern: Budget Minus Expenses
+Problem: A person brings $50, spends half on food and $10 on rides. How much money is left?
+Variable Mapping:
+- Start = 50
+- Food = 1/2 x 50
+- Rides = 10
+Equation Form:
+- Left = Start - Food - Rides
+Reasoning:
+- Food = 25.
+- Left = 15.
+Answer: 15
+
+### Example Pattern: Profit After Added Costs
+Problem: A house is bought for $80,000, repaired for $50,000, and its value increases by 150% of the purchase price. What is the profit?
+Variable Mapping:
+- Purchase = 80,000
+- Repair = 50,000
+- Increase = 150% x Purchase
+Equation Form:
+- New_value = Purchase + Increase
+- Profit = New_value - (Purchase + Repair)
+Reasoning:
+- Increase = 120,000.
+- New_value = 200,000.
+- Total_cost = 130,000.
+- Profit = 70,000.
+Answer: 70,000
+
+## Geometry, Measurement, and Unit Conversion
+
+### Concept
+Use geometric formulas, repeated measurement, decomposition, and unit conversion to make all quantities comparable before solving.
+
+### When to Use
+- The problem involves area, perimeter, length, height, or missing dimensions.
+- A total measurement is built from repeated equal parts.
+- Quantities use different units such as dozens, hours, minutes, watts, or kilowatts.
+
+### Key Trigger Phrases
+- perimeter
+- area
+- length
+- width
+- height
+- around
+- dozen
+- minutes
+- hours
+- kilowatts
+
+### Core Formula
+Perimeter_rectangle = 2l + 2w
+Area_rectangle = l x w
+Missing_part = whole - known_part
+Converted_amount = original_amount x conversion_factor
+Total_units = groups x units_per_group
+
+### Step-by-Step Method
+1. Identify whether the problem is about boundary, surface, missing part, or conversion.
+2. Convert all quantities to consistent units before combining them.
+3. Apply the appropriate geometry or arithmetic formula.
+4. Convert the final answer only if the question asks for a different unit.
+
+### Common Mistakes
+- Using area when the question asks for perimeter.
+- Forgetting that opposite sides appear twice in perimeter.
+- Adding quantities in different units directly.
+- Forgetting that one dozen equals 12.
+
+### Example Pattern: Measurement Decomposition
+Problem: A building is 7 floors tall, each floor is 60 units high, and the first 3 floors form one section. What is the height of the upper section?
+Variable Mapping:
+- Total_height = 7 x 60
+- Lower_section = 3 x 60
+Equation Form:
+- Upper_section = Total_height - Lower_section
+Reasoning:
+- Total_height = 420.
+- Lower_section = 180.
+- Upper_section = 240.
+Answer: 240
+
+### Example Pattern: Dozen Conversion to Unit Price
+Problem: Twenty dozen cups cost $1,200 less than six plates at $6,000 each. What is the cost of one cup?
+Variable Mapping:
+- Plate_total = 6 x 6,000
+- Cup_total = Plate_total - 1,200
+- Total_cups = 20 x 12
+Equation Form:
+- Cost_per_cup = Cup_total / Total_cups
+Reasoning:
+- Plate_total = 36,000.
+- Cup_total = 34,800.
+- Total_cups = 240.
+- Cost_per_cup = 145.
+Answer: 145
+
+## Algebraic Unknowns and Averages
+
+### Concept
+Use a variable when the story gives relationships instead of a direct amount, and use average formulas when a missing value must be reconstructed from a mean.
+
+### When to Use
+- A total is known but one or more parts are unknown.
+- Quantities are described by "more than", "less than", or "times as many".
+- An average is given and one value is missing.
+
+### Key Trigger Phrases
+- total is
+- more than
+- less than
+- times as many
+- average
+- mean
+- missing score
+
+### Core Formula
+x + related_terms = total
+Related_amount = expression_in_x
+Average = total / count
+Total = average x count
+Missing_value = total - known_sum
+
+### Step-by-Step Method
+1. Choose one unknown base quantity as x when needed.
+2. Express each related quantity in terms of x.
+3. Write an equation from the total or condition.
+4. For averages, recover the total first, then subtract known values if one value is missing.
+
+### Common Mistakes
+- Choosing a derived quantity as x and losing the base relationship.
+- Solving for x but not converting to the quantity actually asked.
+- Dividing by the wrong count in average problems.
+- Treating "one-fourth more than x" as x/4 instead of 1.25x.
+
+### Example Pattern: Total With Fraction and Offset
+Problem: Three people collected 43 insects. One collected x, the second collected half of x, and the third collected half of x plus 7. How many did the third person collect?
+Variable Mapping:
+- First = x
+- Second = x/2
+- Third = x/2 + 7
+Equation Form:
+- x + x/2 + (x/2 + 7) = 43
+Reasoning:
+- The halves combine to x.
+- 2x + 7 = 43.
+- x = 18.
+- Third = 16.
+Answer: 16
+
+### Example Pattern: Missing Score From Average
+Problem: Five counted test scores must average 93. The counted known scores are 89, 92, 100, and 86. What missing score is needed?
+Variable Mapping:
+- Count = 5
+- Target_average = 93
+- Known_sum = 89 + 92 + 100 + 86
+Equation Form:
+- Missing = (Count x Target_average) - Known_sum
+Reasoning:
+- Target_total = 465.
+- Known_sum = 367.
+- Missing = 98.
+Answer: 98
+
+## Sequential and Multi-step Mixed Operations
+
+### Concept
+Some problems require several dependent steps, where each new quantity becomes the input for the next step.
+
+### When to Use
+- The story contains ordered actions such as bought, lost, used, then added more.
+- The answer depends on a running total.
+- No single formula solves the whole problem directly.
+
+### Key Trigger Phrases
+- first
+- then
+- after
+- later
+- next
+- left at the end
+
+### Core Formula
+Running_total_next = Running_total_current +/- change
+Final_answer = operation_n(...operation_2(operation_1(inputs)))
+
+### Step-by-Step Method
+1. Identify the intermediate quantities that must be found first.
+2. Apply each step in the exact story order.
+3. Update the running total after every change.
+4. Finish with the exact quantity requested by the question.
+
+### Common Mistakes
+- Jumping to the final operation before deriving all intermediate values.
+- Rearranging steps that depend on current totals.
+- Applying a later fraction or percent to the original amount instead of the updated amount.
+
+### Example Pattern: Count Then Remove Then Add
+Problem: A person has 2 plants on each of 40 ledges, receives 18 more plants, and gives away 1 plant from each ledge. How many plants remain?
+Variable Mapping:
+- Initial = 2 x 40
+- Added = 18
+- Given_away = 1 x 40
+Equation Form:
+- Remaining = Initial + Added - Given_away
+Reasoning:
+- Initial = 80.
+- After_addition = 98.
+- Given_away = 40.
+- Remaining = 58.
+Answer: 58
+
+### Example Pattern: Multi-layer Cost Target
+Problem: A jacket costs $30, two pairs of shoes cost $20 each, a student already has $10, earns $20 babysitting, and earns $4 each time mowing the lawn. How many times must the lawn be mowed?
+Variable Mapping:
+- Total_cost = 30 + (2 x 20)
+- Available = 10 + 20
+- Needed = Total_cost - Available
+Equation Form:
+- Mows_needed = Needed / 4
+Reasoning:
+- Total_cost = 70.
+- Available = 30.
+- Needed = 40.
+- Mows_needed = 10.
+Answer: 10

@@ -1,0 +1,88 @@
+{
+    "query": "Mark has a garden with flowers. He planted plants of three different colors in it. Ten of them are yellow, and there are 80% more of those in purple. There are only 25% as many green flowers as there are yellow and purple flowers. How many flowers does Mark have in his garden?",
+
+    "standard_retrieval": {
+        "input": "Mark has a garden with flowers. He planted plants of three different colors in it. Ten of them are yellow, and there are 80% more of those in purple. There are only 25% as many green flowers as there are yellow and purple flowers. How many flowers does Mark have in his garden?",
+        "method": "Embed query directly → Search",
+        "results_count": 3,
+        "chunks": [
+            {
+                "chunk_id": "doc1_chunk3_a1b2c3d4",
+                "text_preview": "Section 2.1: Percentage Increase and Decrease. A percentage increase of X% on a base value N means: New Value = N × (1 + X/100). Example: 80% more than 10 means multiply by 1.8, not add 8. Common error: confusing '80% more than N' with '80% of N'...",
+                "source": "Elementary Arithmetic and Word Problems",
+                "topic": "percentages",
+                "distance": 98234.55
+            },
+            {
+                "chunk_id": "doc1_chunk7_e5f6g7h8",
+                "text_preview": "Section 2.3: Fraction of a Total. When a group is described as X% as many as another group, compute: Quantity = Reference_Total × (X/100). The reference total must be the COMBINED value of all groups being referenced, not just one sub-group...",
+                "source": "Elementary Arithmetic and Word Problems",
+                "topic": "percentages",
+                "distance": 102871.18
+            },
+            {
+                "chunk_id": "doc2_chunk2_i9j0k1l2",
+                "text_preview": "Chapter 1: Counting and Addition. To find total count across multiple categories, calculate each category independently then sum: Total = Category_A + Category_B + Category_C. Verify each step before summing to avoid compounding errors...",
+                "source": "Basic Mathematics Textbook",
+                "topic": "arithmetic",
+                "distance": 109540.77
+            }
+        ]
+    },
+
+    "hyde_retrieval": {
+        "input": "Yellow = 10. Purple = 10 × 1.8 = 18 (since 80% more means multiply by 1.8). Green = (10 + 18) × 0.25 = 28 × 0.25 = 7 (since 25% as many as yellow+purple combined). Total = 10 + 18 + 7 = 35 flowers.",
+        "method": "Generate hypothesis → Embed → Search",
+        "results_count": 3,
+        "chunks": [
+            {
+                "chunk_id": "doc1_chunk3_a1b2c3d4",
+                "text_preview": "Section 2.1: Percentage Increase and Decrease. A percentage increase of X% on a base value N means: New Value = N × (1 + X/100). Example: 80% more than 10 means multiply by 1.8, not add 8. Common error: confusing '80% more than N' with '80% of N'...",
+                "source": "Elementary Arithmetic and Word Problems",
+                "topic": "percentages",
+                "distance": 89120.44
+            },
+            {
+                "chunk_id": "doc1_chunk7_e5f6g7h8",
+                "text_preview": "Section 2.3: Fraction of a Total. When a group is described as X% as many as another group, compute: Quantity = Reference_Total × (X/100). The reference total must be the COMBINED value of all groups being referenced, not just one sub-group...",
+                "source": "Elementary Arithmetic and Word Problems",
+                "topic": "percentages",
+                "distance": 91458.29
+            },
+            {
+                "chunk_id": "doc2_chunk9_q7r8s9t0",
+                "text_preview": "Section 3.2: Multi-step Word Problems. Break the problem into parts. Calculate each unknown in order. Apply the correct formula for each step. Re-read the question to ensure you are referencing the right quantity (e.g. combined total vs. single group)...",
+                "source": "Basic Mathematics Textbook",
+                "topic": "arithmetic",
+                "distance": 97340.12
+            }
+        ]
+    },
+
+    "final_merged": {
+        "method": "Merge both + De-duplicate + Re-rank",
+        "results_count": 3,
+        "chunks": [
+            {
+                "chunk_id": "doc1_chunk3_a1b2c3d4",
+                "text_preview": "Section 2.1: Percentage Increase and Decrease. A percentage increase of X% on a base value N means: New Value = N × (1 + X/100). Example: 80% more than 10 means multiply by 1.8, not add 8. Common error: confusing '80% more than N' with '80% of N'...",
+                "distance": 80208.39,
+                "found_by": "both"
+            },
+            {
+                "chunk_id": "doc1_chunk7_e5f6g7h8",
+                "text_preview": "Section 2.3: Fraction of a Total. When a group is described as X% as many as another group, compute: Quantity = Reference_Total × (X/100). The reference total must be the COMBINED value of all groups being referenced, not just one sub-group...",
+                "distance": 82312.46,
+                "found_by": "both"
+            },
+            {
+                "chunk_id": "doc2_chunk9_q7r8s9t0",
+                "text_preview": "Section 3.2: Multi-step Word Problems. Break the problem into parts. Calculate each unknown in order. Apply the correct formula for each step. Re-read the question to ensure you are referencing the right quantity (e.g. combined total vs. single group)...",
+                "distance": 97340.12,
+                "found_by": "hyde"
+            }
+        ]
+    },
+
+    "prompt_sent_to_llm": "You are a helpful assistant. Answer the user's question directly and concisely.\n\nRELEVANT DOCUMENTS:\n\n[Source 1: Elementary Arithmetic and Word Problems]\nSection 2.1: Percentage Increase and Decrease\nA percentage increase of X% on a base value N means:\n  New Value = N x (1 + X/100)\nCommon error: '80% more than N' means multiply by 1.8 — NOT add 8 or multiply by 0.8.\n\n[Source 2: Elementary Arithmetic and Word Problems]\nSection 2.3: Fraction of a Total\nWhen a group is X% as many as another group:\n  Quantity = Reference_Total x (X/100)\nThe reference total must be the COMBINED value of all groups referenced.\n\n[Source 3: Basic Mathematics Textbook]\nSection 3.2: Multi-step Word Problems\nBreak the problem into parts. Calculate each unknown in order.\nRe-read the question to ensure you reference the right quantity.\n\nUser: Mark has a garden with flowers. He planted plants of three different colors. Ten are yellow, 80% more are purple, and only 25% as many green as yellow and purple combined. How many total?\nAssistant:"
+}

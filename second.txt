@@ -1,0 +1,347 @@
+
+[01/50] idx=1 gold=18 pred=[To be continued in the next step] matched=False elapsed=96.54s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. First, let's find out how long Tom sails from 1 PM to 4 PM.
+- The time differ...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (1 boosted)
+[Chat] Prompt length: 3015 chars
+[Chat] Reply: 932 chars
+============================================================
+
+[02/50] idx=2 gold=5 pred=40 matched=False elapsed=61.44s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: Let's denote the number of kittens adopted from the shelter as `a`.
+According to...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (2 boosted)
+[Chat] Prompt length: 3213 chars
+[Chat] Reply: 772 chars
+============================================================
+
+[03/50] idx=3 gold=40 pred=40 matched=True elapsed=76.31s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. Janet pays $500 for the material.
+2. She pays another $800 for the jeweler to...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (2 boosted)
+[Chat] Prompt length: 2554 chars
+[Chat] Reply: 3894 chars
+============================================================
+
+[04/50] idx=4 gold=1430 pred=1430 matched=True elapsed=171.09s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: Let's break down the problem:
+1. Jim spends 2 hours watching TV each time he wat...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (0 boosted)
+[Chat] Prompt length: 2343 chars
+[Chat] Reply: 901 chars
+============================================================
+
+[05/50] idx=5 gold=36 pred=48 matched=False elapsed=70.8s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. Let's denote the number of copies Harald sold as H and the number of copies M...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (2 boosted)
+[Chat] Prompt length: 2913 chars
+[Chat] Reply: 696 chars
+============================================================
+
+[06/50] idx=6 gold=8000 pred=8000 matched=True elapsed=66.26s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=False word_problem=False topic=general type=explanation
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=False word_problem=False topic=general type=explanation
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: The total number of fish caught by Anakin and Locsin can be calculated by summin...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (1 boosted)
+[Chat] Prompt length: 2336 chars
+[Chat] Reply: 798 chars
+============================================================
+
+[07/50] idx=7 gold=32 pred=29 matched=False elapsed=68.97s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. Bo has 40 crabs.
+2. Monic has 4 fewer crabs than Bo, so Monic has 40 - 4 = 36...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (3 boosted)
+[Chat] Prompt length: 2497 chars
+[Chat] Reply: 781 chars
+============================================================
+
+[08/50] idx=8 gold=122 pred=126 matched=False elapsed=60.07s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. Let's denote the amount each friend paid for the tickets as `t`. So, the tota...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (0 boosted)
+[Chat] Prompt length: 2958 chars
+[Chat] Reply: 582 chars
+============================================================
+
+[09/50] idx=9 gold=34 pred=34 matched=True elapsed=99.47s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. First, let's find out how many pounds of insects the flock needs per week.
+Du...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (0 boosted)
+[Chat] Prompt length: 2380 chars
+[Chat] Reply: 1056 chars
+============================================================
+
+[10/50] idx=10 gold=5 pred=5 matched=True elapsed=67.28s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: Let's break down the problem:
+1. Elaine started with 20 cards.
+2. In the first m...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (0 boosted)
+[Chat] Prompt length: 3176 chars
+[Chat] Reply: 1927 chars
+============================================================
+
+[11/50] idx=11 gold=320 pred=240 matched=False elapsed=112.02s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: Let's break this down:
+1. First, let's find out how many cups are in 20 dozens. ...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+        [Chat] 4 chunks (0 boosted)
+[Chat] Prompt length: 2585 chars
+[Chat] Reply: 2017 chars
+============================================================
+
+[12/50] idx=12 gold=145 pred=0 matched=False elapsed=111.44s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. First, let's find out how many pieces Kalinda can add per minute: Kalinda = 4...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (0 boosted)
+[Chat] Prompt length: 2650 chars
+[Chat] Reply: 1138 chars
+============================================================
+
+[13/50] idx=13 gold=1 pred=1 matched=True elapsed=102.29s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. First, let's find out how many cows are initially in the ten stalls.
+Initial ...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (0 boosted)
+[Chat] Prompt length: 3153 chars
+[Chat] Reply: 934 chars
+============================================================
+
+[14/50] idx=14 gold=192 pred=8 matched=False elapsed=80.15s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=False word_problem=False topic=general type=explanation
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=False word_problem=False topic=general type=explanation
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: In three years, Ann's brother will be 12 years old. This is calculated by determ...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (1 boosted)
+[Chat] Prompt length: 2093 chars
+[Chat] Reply: 239 chars
+============================================================
+
+[15/50] idx=15 gold=21 pred=21 matched=True elapsed=28.56s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. We know that there are 30 boys in the classroom.
+2. The number of girls is 3 ...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (2 boosted)
+[Chat] Prompt length: 2569 chars
+[Chat] Reply: 641 chars
+============================================================
+
+[16/50] idx=16 gold=123 pred=93 matched=False elapsed=58.5s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. Let's denote the number of people who got on the bus at the terminal as 'x'.
+...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (1 boosted)
+[Chat] Prompt length: 2718 chars
+[Chat] Reply: 1240 chars
+============================================================
+
+[17/50] idx=17 gold=14 pred=20 matched=False elapsed=72.67s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=True topic=general type=word_problem
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=True topic=general type=word_problem
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...
+[Retrieval]   Hypothesis: 1. Let's denote the number of steps Elliott took during his jog as X.
+2. We know...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 3: Merge/rerank 8 candidates...
+[Retrieval]   -> 4 final chunks returned
+[Chat] 4 chunks (1 boosted)
+[Chat] Prompt length: 3091 chars
+[Chat] Reply: 1144 chars
+============================================================
+
+[18/50] idx=18 gold=2000 pred=2000 matched=True elapsed=101.05s
+
+============================================================
+[Chat] POST /api/chat/
+[Chat] math=True word_problem=False topic=geometry type=concept
+[Chat] Running HyDE hybrid retrieval...
+[Retrieval] math=True word_problem=False topic=geometry type=concept
+[Retrieval] Step 1: Standard retrieval...
+[Retrieval]   -> 4 chunks
+[Retrieval] Step 2: Generating HyDE hypothesis...

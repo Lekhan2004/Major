@@ -1,0 +1,207 @@
+{
+  "total": 25,
+  "matched": 16,
+  "accuracy_like": 0.64,
+  "results": [
+    {
+      "idx": 1,
+      "gold": "7",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Total amount of money: $65.00\n- Amount spent on meat: 40% of total amount\n- Remaining amount after spending on meat: (1 - 0.4) * $65 = $39\n- Amount spent on heavy cream: $5.00 less than one-third of the",
+      "elapsed_sec": 72.17
+    },
+    {
+      "idx": 2,
+      "gold": "468",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Bernie breaks 3 guitar strings per week.\n- Each guitar string costs $3 to replace.\n- There are 52 weeks in a year.\n\nStep 2 \u2014 PLAN: To find the total amount spent on guitar strings over a year, we need t",
+      "elapsed_sec": 37.74
+    },
+    {
+      "idx": 3,
+      "gold": "8",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- John's excavation rate: 6 cubic feet/hour (Source 1: Problem 3)\n- Machine's excavation rate when not under maintenance: 10 cubic feet/hour (Source 1: Problem 3)\n- Maintenance time for the machine: 30 mi",
+      "elapsed_sec": 60.13
+    },
+    {
+      "idx": 4,
+      "gold": "69",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Colin starts with 5 points (Source 1: Problem 4)\n- Colin wins 6 points in the first round (Source 1: Problem 4)\n- In the second round, Colin wins twice as many points as he won in the first round, which",
+      "elapsed_sec": 37.63
+    },
+    {
+      "idx": 5,
+      "gold": "8",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Hourly wage: $15/hr (Source 1, Problem 5)\n- Weekly hours worked: 30 hours/week (Source 1, Problem 5)\n- Cost of the car: $3600 (Source 1, Problem 5)\n\nStep 2 \u2014 PLAN: To find out how many weeks Marge needs",
+      "elapsed_sec": 34.42
+    },
+    {
+      "idx": 6,
+      "gold": "30",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are the number of games (38), the number of wins (15), the number of ties (5), the number of losses (6), and the required total points (80). [Source 1]\n\nStep 2 \u2014 PLAN: To find out how many more points Andy's t",
+      "elapsed_sec": 43.77
+    },
+    {
+      "idx": 7,
+      "gold": "5",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are the number of books Molly has read so far (5), the total number of books needed to win the contest (25), and the time period for the contest (from January to May).\n\nStep 2 \u2014 PLAN: To find out how many more",
+      "elapsed_sec": 37.78
+    },
+    {
+      "idx": 8,
+      "gold": "24",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The number of students who complete their homework every day is 32 (half of the total). The total number of jellybeans is 384.\n\nStep 2 \u2014 PLAN: To find out how many jelly beans each eligible student receives, we need to divide the ",
+      "elapsed_sec": 32.06
+    },
+    {
+      "idx": 9,
+      "gold": "112",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The number of books and articles for both Bob and Emily, the number of chapters in a book, the number of paragraphs in a chapter, the number of sections in an article, and the number of paragraphs in a section.\n\n- For Bob: 2 books",
+      "elapsed_sec": 44.25
+    },
+    {
+      "idx": 10,
+      "gold": "180",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The number of dumplings eaten by each person is given. Leah's 1st friend ate 30 dumplings, her 2nd friend ate twice as many (60 dumplings), and Leah ate 1.5 times as many dumplings as her 2nd friend (90 dumplings).\n\nStep 2 \u2014 PLAN:",
+      "elapsed_sec": 40.77
+    },
+    {
+      "idx": 11,
+      "gold": "50",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are the number of each flavor of candy that Francis ate (lemon: 10, orange: 4, cherry: 16), and the initial number of each flavor of candy (lemon: 20, orange: 20, cherry: 20).\n\nStep 2 \u2014 PLAN: Calculate the num",
+      "elapsed_sec": 57.78
+    },
+    {
+      "idx": 12,
+      "gold": "22",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- The cost of the bike: $450 (Source 2, Problem 12)\n- The amount Maryann already has saved up: $120 (Source 2, Problem 12)\n- The hourly wage: $15/hour (Source 2, Problem 12)\n\nStep 2 \u2014 PLAN: We need to fin",
+      "elapsed_sec": 32.3
+    },
+    {
+      "idx": 13,
+      "gold": "1100",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " STEP 1 \u2014 IDENTIFY: The area to be covered is 200 square feet, each tile has a size of 0.5 feet by 0.5 feet (area = side^2), Henry can do 40 tiles per hour at first and 60 tiles per hour after taking a break, the price per tile is $2.50.\n\nSTEP 2 \u2014 PL",
+      "elapsed_sec": 58.14
+    },
+    {
+      "idx": 14,
+      "gold": "1764",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are the number of houses (3), the amount of paint required for each house, the cost per gallon ($35), and the bulk discount (10%).\n\nStep 2 \u2014 PLAN: First, calculate the total amount of paint needed. Then, check",
+      "elapsed_sec": 44.38
+    },
+    {
+      "idx": 15,
+      "gold": "8190",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The number of carts loaded in the first hour is 15 (Source 1: Problem 15). For each of the next three hours, the miner loads twice as many carts. Each cart weighs 78 pounds (Source 1: Problem 15).\n\nStep 2 \u2014 PLAN: To find the total",
+      "elapsed_sec": 48.64
+    },
+    {
+      "idx": 16,
+      "gold": "8400",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The number of passengers (180), the percentage of fullness (2/3), and the carry-on bag fee ($35 per bag).\n\nStep 2 \u2014 PLAN: Calculate the number of full passengers, then multiply by the number of bags each passenger brings and the c",
+      "elapsed_sec": 41.56
+    },
+    {
+      "idx": 17,
+      "gold": "215",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Number of tops bought at Forever 21: 4\n- Prices of the tops: $12.99, $6.99, $17.99, $21.99 (in that order)\n- Number of pants bought at Forever 21: 3\n- Price of each pant: $15.99\n- Total amount spent at ",
+      "elapsed_sec": 74.31
+    },
+    {
+      "idx": 18,
+      "gold": "132",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Number of arrangements: 12\n- Roses per arrangement: 4\n- Cost of roses per dozen: $15\n- Daisies per arrangement: 3\n- Cost of daisies per set: $8\n\nStep 2 \u2014 PLAN:\n- Calculate the cost of roses for one arra",
+      "elapsed_sec": 49.87
+    },
+    {
+      "idx": 19,
+      "gold": "384",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Adoption fee: $200 [Source 1]\n- Litter boxes cost: $30 [Source 1]\n- One package of litter costs: $17 [Source 1]\n- A bag of dry food costs: $55 [Source 1]\n- Wet food costs: $1.50 per can [Source 1]\n- Num",
+      "elapsed_sec": 46.21
+    },
+    {
+      "idx": 20,
+      "gold": "80",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Samantha earns $5 per chore.\n- She does 3 chores each day.\n- There are 7 days in a week.\n- She spends $25 on a helmet.\n\nStep 2 \u2014 PLAN:\n- Calculate the total amount earned from doing chores for one week ",
+      "elapsed_sec": 32.62
+    },
+    {
+      "idx": 21,
+      "gold": "15",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The duration of Frank's break (half an hour), the time he left (3:20 pm), and the time he returned (4:05).\n\nStep 2 \u2014 PLAN: Calculate the difference between the time Frank returned and the end of his scheduled half-hour break, then",
+      "elapsed_sec": 39.86
+    },
+    {
+      "idx": 22,
+      "gold": "4",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Number of albums Janet wants to listen to: 20 (Source 1: Problem 22)\n- Number of albums Janet has listened to so far: 12 (given in the question)\n- Day of the week today is: Thursday (given in the questi",
+      "elapsed_sec": 43.12
+    },
+    {
+      "idx": 23,
+      "gold": "9",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFIED: Number of boxes of pants = 2, Number of boxes of dresses = 3, Number of boxes of shoes = 1, Number of boxes of shirts is unknown but it's 3 more than the other three boxes combined.\n\nStep 2 \u2014 PLAN: Let x be the number of boxes o",
+      "elapsed_sec": 40.29
+    },
+    {
+      "idx": 24,
+      "gold": "132",
+      "matched": true,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: The given quantities are:\n- Time to mow Lawn 1: 15 minutes (Source 1: Problem 24)\n- Difference in time between Lawn 2 and Lawn 1: 18 minutes (Source 1: Problem 24)\n- Additional time for Lawn 3 compared to Lawn 1: 20% more (Source ",
+      "elapsed_sec": 71.09
+    },
+    {
+      "idx": 25,
+      "gold": "72",
+      "matched": false,
+      "rag_used": true,
+      "reply_preview": " Step 1 \u2014 IDENTIFY: List every given quantity:\n- Whole chicken price: $12 (Source 1, Problem 25)\n- Number of cans of chopped chicken breast: 6\n- Price per can: $2 (Source 1, Problem 25)\n- Macadamia nuts weight: 1 lb.\n- Price per lb.: $24 (Source 1, P",
+      "elapsed_sec": 50.77
+    }
+  ]
+}

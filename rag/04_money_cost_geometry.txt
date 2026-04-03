@@ -1,0 +1,191 @@
+## Money and Cost
+
+### Concept
+Compute total spending, earnings, revenue, profit, or unit price using quantity and price relationships.
+
+### When to Use
+- Items have prices per unit, per pack, or per serving.
+- A budget is reduced by expenses.
+- The question asks for profit, total cost, or cost per item.
+
+### Key Trigger Phrases
+- costs
+- price each
+- sold for
+- earns
+- profit
+- left to spend
+- unit price
+
+### Core Formula
+Total cost = quantity x unit_price
+Revenue = quantity x selling_price
+Profit = revenue - cost
+Budget left = starting_money - total_spent
+Unit price = total_cost / total_units
+
+### Step-by-Step Method
+1. Compute the cost or revenue of each category separately.
+2. Add costs together if multiple items are bought.
+3. Subtract expenses from a budget or subtract cost from revenue for profit.
+4. Divide only when the question asks for a per-item amount.
+
+### Common Mistakes
+- Mixing cost and selling price.
+- Forgetting to include improvement or supply costs before profit.
+- Using total money earned when the question asks for money left.
+
+### Example Pattern: Budget Minus Expenses
+Problem: A person brings $50, spends half on food and $10 on rides. How much money is left?
+Variable Mapping:
+- Starting money = 50
+- Food cost = 1/2 x 50
+- Ride cost = 10
+Equation Form:
+- Left = 50 - 25 - 10
+Reasoning:
+- Food costs 25.
+- Money left = 15.
+Answer: 15
+
+### Example Pattern: Profit After Added Costs
+Problem: A house is bought for $80,000, repaired for $50,000, and its value increases by 150% of the purchase price. What is the profit?
+Variable Mapping:
+- Purchase price = 80,000
+- Repair cost = 50,000
+- Increase = 150% of 80,000
+Equation Form:
+- New value = purchase price + increase
+- Profit = new value - (purchase price + repair cost)
+Reasoning:
+- Increase = 120,000.
+- New value = 200,000.
+- Total spent = 130,000.
+- Profit = 70,000.
+Answer: 70,000
+
+## Geometry and Measurement
+
+### Concept
+Use geometric formulas or measurement decomposition to find length, perimeter, area, volume, or missing dimensions.
+
+### When to Use
+- The problem involves rectangles, floors, fences, pages, heights, or total distance around a shape.
+- A total measurement is built from repeated equal parts.
+- One part of a measurement must be subtracted from the whole to find the rest.
+
+### Key Trigger Phrases
+- perimeter
+- area
+- height
+- width
+- length
+- around
+- floor
+- sides
+
+### Core Formula
+Perimeter of rectangle = 2l + 2w
+Area of rectangle = l x w
+Missing part = whole - known part
+Repeated height = floors x height_per_floor
+
+### Step-by-Step Method
+1. Identify whether the problem asks for boundary, surface, or missing part.
+2. Compute any repeated equal section first.
+3. Add side lengths for perimeter or multiply dimensions for area.
+4. Subtract a known part from the total if the question asks for the remaining section.
+
+### Common Mistakes
+- Using area when the question asks for perimeter.
+- Forgetting that opposite sides of a rectangle appear twice in perimeter.
+- Failing to subtract the known section from the total height or length.
+
+### Example Pattern: Measurement Decomposition
+Problem: A building is 7 floors tall, each floor is 60 units high, and the first 3 floors form one section. What is the height of the upper section?
+Variable Mapping:
+- Total height = 7 x 60
+- Lower section = 3 x 60
+Equation Form:
+- Upper section = total height - lower section
+Reasoning:
+- Total height = 420.
+- Lower section = 180.
+- Upper section = 240.
+Answer: 240
+
+### Example Pattern: Rectangle Perimeter
+Problem: A rectangular fence has length 20 and width 15. What is the total fence length?
+Variable Mapping:
+- Length = 20
+- Width = 15
+Equation Form:
+- Perimeter = 2(20) + 2(15)
+Reasoning:
+- Long sides total = 40.
+- Short sides total = 30.
+- Perimeter = 70.
+Answer: 70
+
+## Unit Conversion
+
+### Concept
+Convert quantities to matching units before using arithmetic, rate, or cost formulas.
+
+### When to Use
+- The problem mixes dozens, pounds, liters, pages per sheet, hours and minutes, or watts and kilowatts.
+- A formula cannot be applied until units match.
+- The answer asks for a different unit than the data uses.
+
+### Key Trigger Phrases
+- dozen
+- half dozen
+- pounds
+- liters
+- minutes
+- hours
+- pages per sheet
+- kilowatts
+
+### Core Formula
+Converted amount = original amount x conversion factor
+Total units = groups x units_per_group
+
+### Step-by-Step Method
+1. Identify all units appearing in the problem.
+2. Convert to one consistent unit before combining values.
+3. Perform the main arithmetic.
+4. Convert the final result only if the answer requires another unit.
+
+### Common Mistakes
+- Adding quantities from different units directly.
+- Forgetting that one dozen equals 12.
+- Converting only one term in a multi-term expression.
+
+### Example Pattern: Dozen Conversion to Unit Price
+Problem: Twenty dozen cups cost $1,200 less than six plates at $6,000 each. What is the cost of one cup?
+Variable Mapping:
+- Plate total = 6 x 6,000
+- Cup total = plate total - 1,200
+- Total cups = 20 x 12
+Equation Form:
+- Cost per cup = cup total / total cups
+Reasoning:
+- Plate total = 36,000.
+- Cup total = 34,800.
+- Total cups = 240.
+- Cost per cup = 145.
+Answer: 145
+
+### Example Pattern: Power Unit Conversion
+Problem: An air conditioner saves 2,700 watts per day for 30 days. How many kilowatts are saved in total?
+Variable Mapping:
+- Daily savings = 2,700 watts
+- Days = 30
+- 1 kilowatt = 1,000 watts
+Equation Form:
+- Total kilowatts = (2,700 x 30) / 1,000
+Reasoning:
+- Total watts saved = 81,000.
+- Total kilowatts saved = 81.
+Answer: 81

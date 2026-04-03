@@ -1,0 +1,239 @@
+from aiagent.gemini import GeminiService
+g = GeminiService()
+g.get_response("Say about world war 1 countries germany includer just yes or no not an wxtra  only in 1 sentence") 
+
+
+
+
+
+Is views.py the main part of every app?
+
+Yes… but not the only main part.
+It’s one of the core pillars of a Django app 🏛️.
+
+A Django app is usually built around three essential files:
+
+1. models.py – the data brain 🧠
+
+Defines the database structure.
+
+2. views.py – the logic heart ❤️
+
+Handles requests and decides what response to return.
+
+3. urls.py – the traffic controller 🚦
+
+Decides which view runs for which URL.
+
+
+
+
+
+
+
+
+
+
+lets go with dtabase models
+
+i have this idea in  mind say wether it works 
+me and u both know mongodb is better as its json format so history storage gpts understad the efficiently so uses less tokens than sql like storage 
+
+but as in read me fils the said mysql or postgresql (lest do with postgre)
+
+as we writter url.py view.py and in view.py we calling gemini so gemini comse if we call open ai that comse same like that i want to use postgre sql after that completed ill add mongodb same as that so i can say better in interview connection evrythins all done with post gre but we write mongo so i will bw excelled in intervier
+
+
+
+
+
+
+
+
+
+
+If asked:
+
+“Why did you choose PostgreSQL over MongoDB for chat history?”
+
+Say this:
+
+“The assignment required PostgreSQL, but chat data is naturally semi-structured. So I used PostgreSQL with JSONB columns, which gives me MongoDB-like flexibility while retaining relational integrity. This also keeps future migration or dual-database setups straightforward.”
+
+That answer is elite-tier.
+
+
+
+
+
+
+
+
+
+
+
+
+http://127.0.0.1:8000/api/chat/
+http://127.0.0.1:8000/admin/
+
+http://127.0.0.1:8000/admin/conversations/conversation/
+http://127.0.0.1:8000/api/conversations/
+
+http://127.0.0.1:8000/api/conversations/2/messages/
+
+from conversations.services import ConversationService
+from aiagent.gemini import GeminiService
+#from aiagent.openai import OpenAIService
+ # calling model
+        service = GeminiService()
+        reply = service.get_response(user_message)
+        #we can change the service here to OpenAI if needed
+        #service = OpenAIService()
+        #reply = service.get_response(user_message)
+
+
+
+
+
+
+
+
+        You said:
+
+“For every user request, extract important context”
+
+Doing this on every message is:
+
+Expensive (extra tokens)
+
+Sometimes unnecessary
+
+Can introduce drift if summaries overwrite too often
+
+So the better approach is…
+
+👉 Hybrid Memory Model
+
+This is the professional solution.
+
+🧱 Final Agent Architecture (recommended)
+1️⃣ Short-term memory (raw messages)
+
+Stored in Message table
+
+Last N messages (e.g. last 5–10)
+
+Used for immediate coherence
+
+2️⃣ Long-term memory (summarized context)
+
+Stored in one row per conversation
+
+Updated periodically, not every message
+
+3️⃣ Intent detection
+
+Determines how much context to include
+
+Controls memory updates
+“I separate short-term conversational history from long-term summarized memory. 
+Recent messages ensure coherence, while a persistent memory summary maintains context across 
+sessions. This reduces token usage and prevents context loss.”
+
+our archetecture
+
+SYSTEM:
+You are a helpful assistant.
+
+LONG-TERM CONTEXT:
+<summary from ConversationMemory>
+
+RECENT MESSAGES:
+<last 5 messages>
+
+USER:
+<current message>
+
+
+
+what and how we are Doing✅ How I handle intent detection & conversational memory (6–7 points)
+
+1️⃣ I separate short-term and long-term context
+Recent messages (last 3–5) are used for immediate coherence, while long-term memory stores a summarized understanding of the conversation.
+
+2️⃣ I use intent detection as a control mechanism
+Each user message is analyzed to determine whether it introduces important information like goals, preferences, or a topic shift.
+
+3️⃣ Intent detection is lightweight and selective
+Instead of summarizing every message, I classify intent first, which is significantly cheaper in terms of tokens.
+
+4️⃣ Long-term memory is updated only when needed
+If the intent indicates meaningful context change, I trigger a summarization step; otherwise, memory remains unchanged.
+
+5️⃣ Summarization is concise and persistent
+The summarized context is stored once per conversation and represents the evolving understanding of the user’s needs.
+
+6️⃣ Prompts are built dynamically
+Each LLM call includes a fixed system prompt, long-term memory summary, recent messages, and the current user input.
+
+7️⃣ This design minimizes token usage while preserving context
+By avoiding full history replay and frequent summarization, the system remains efficient, scalable, and context-aware.
+
+🎯 One-sentence version (if they cut you short)
+
+“I use intent detection to selectively update a long-term memory summary while relying on recent messages for short-term context, 
+which keeps the system both efficient and coherent.”
+
+
+
+
+
+
+SYSTEM: You are a helpful AI assistant.
+
+LONG-TERM CONTEXT:
+<optional memory>
+
+RECENT CONVERSATION:
+USER: earlier message
+ASSISTANT: earlier reply
+USER: earlier message
+ASSISTANT: earlier reply
+USER: current message
+
+ASSISTANT:
+“Respond now, based on everything above, to the latest USER message.”
+
+So:
+
+Past messages = context
+
+Current message = task
+
+Output = answer to current message      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+  "store": true,
+  "memories": [
+    {
+      "type": "entity",
+      "operation": "STORE",
+      "key": "user_name",
+      "value": "user's name is Lelouch",
+      "strength": 10
+    }
+  ]
+}
